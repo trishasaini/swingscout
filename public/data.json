@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:28:28.788Z",
+  "generatedAt": "2026-12-13T01:03:17.060Z",
   "dataAsOf": "2026-12-11",
   "demo": false,
   "marketHealth": {
@@ -21,13 +21,13 @@
       "kind": "result",
       "ticker": "A",
       "name": "Agilent Technologies, Inc.",
-      "price": 176.63,
-      "ema50": 174.25,
-      "ema20": 179.59,
-      "extensionPct": 1.37,
-      "rsi": 47.49,
+      "price": 176.13,
+      "ema50": 174.32,
+      "ema20": 179.26,
+      "extensionPct": 1.04,
+      "rsi": 46.86,
       "beta": 1.21,
-      "avgVolume": 1918673,
+      "avgVolume": 1910459,
       "daysToEarnings": 74,
       "filterChecks": {
         "price": true,
@@ -37,45 +37,37 @@
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "verdict": "AVOID",
-      "verdictColor": "red",
-      "verdictSummary": "sharp candles (large range)",
+      "lastBarDate": "2026-12-11",
+      "verdict": "NOT YET",
+      "verdictColor": "yellow",
+      "verdictSummary": "buyers not yet absorbing the dip, volume not yet drying up — needs more time",
       "signals": {
         "candleSize": {
           "label": "Small candles",
-          "pass": false,
-          "value": "recent avg range 4.22 vs 60d 4.86",
-          "detail": "87% of baseline (want <80%)"
+          "pass": true,
+          "value": "recent avg range 3.82 vs 60d 4.86",
+          "detail": "79% of baseline (want <80%)"
         },
         "candleOverlap": {
           "label": "Buyers absorbing dip",
           "pass": false,
-          "value": "1/4 red candles recovered by a later green close",
+          "value": "1/5 red candles recovered by a later green close",
           "detail": "green candle closes above red candle's open (want ≥50% of red candles recovered)"
         },
         "volumeTrend": {
           "label": "Declining volume",
           "pass": false,
-          "value": "pullback vol 1,704,935 vs 20d 1,918,673",
-          "detail": "89% of 20d avg (want <80%; >100% = distribution)"
+          "value": "pullback vol 1,682,878 vs 20d 1,910,459",
+          "detail": "88% of 20d avg (want <80%; >100% = distribution)"
         },
         "emaDirection": {
           "label": "EMA50 rising",
           "pass": true,
-          "value": "today 174.25 · 5d 172.44 · 10d 170.46",
+          "value": "today 174.32 · 5d 172.91 · 10d 170.84",
           "detail": "today > 5d ago > 10d ago"
         }
       },
       "bars": [
-        {
-          "time": "2026-09-17",
-          "open": 156,
-          "high": 156.89,
-          "low": 154.03,
-          "close": 156.34,
-          "volume": 2893908
-        },
         {
           "time": "2026-09-18",
           "open": 156,
@@ -547,73 +539,80 @@
           "low": 176.33,
           "close": 176.63,
           "volume": 1669515
+        },
+        {
+          "time": "2026-12-11",
+          "open": 176.15,
+          "high": 177.85,
+          "low": 174.66,
+          "close": 176.13,
+          "volume": 1550533
         }
       ],
       "series": {
         "ema50": [
-          144.95,
-          145.4,
-          146.05,
-          146.88,
-          147.6,
-          148.59,
-          149.54,
-          150.55,
-          151.51,
-          152.32,
-          152.89,
-          153.47,
-          154.17,
-          154.76,
-          155.33,
-          155.83,
-          156.41,
-          156.99,
-          157.56,
-          158.21,
-          158.89,
-          159.44,
-          159.85,
-          160.37,
-          161.05,
-          161.55,
-          162,
-          162.55,
-          163.14,
+          145.42,
+          146.07,
+          146.9,
+          147.62,
+          148.61,
+          149.56,
+          150.57,
+          151.53,
+          152.34,
+          152.9,
+          153.49,
+          154.18,
+          154.78,
+          155.34,
+          155.84,
+          156.42,
+          157,
+          157.58,
+          158.22,
+          158.9,
+          159.45,
+          159.86,
+          160.38,
+          161.06,
+          161.56,
+          162.01,
+          162.56,
+          163.15,
           163.86,
-          164.53,
-          164.94,
+          164.54,
+          164.95,
           165.22,
           165.62,
-          166.07,
+          166.08,
           166.3,
           166.63,
           167.16,
           167.58,
           167.95,
-          168.14,
-          168.37,
-          168.55,
-          168.69,
-          169.03,
-          169.28,
-          169.32,
+          168.15,
+          168.38,
+          168.56,
+          168.7,
+          169.04,
+          169.29,
+          169.33,
           169.59,
-          170.13,
+          170.14,
           170.46,
           170.84,
-          171.24,
+          171.25,
           171.58,
-          172.06,
-          172.44,
+          172.07,
+          172.45,
           172.91,
-          173.38,
+          173.39,
           173.8,
           174.15,
-          174.25
+          174.25,
+          174.32
         ],
         "ema20": [
-          149.92,
           150.54,
           151.63,
           153.12,
@@ -672,43 +671,43 @@
           179.14,
           179.61,
           179.9,
-          179.59
+          179.59,
+          179.26
         ],
         "rsi": [
-          62.55,
-          62.72,
-          68.97,
-          73.6,
-          69.52,
-          75.25,
-          75.15,
-          76.77,
-          76.37,
-          70.4,
-          59.95,
-          61.16,
-          64.82,
-          61.35,
-          60.92,
-          59.2,
-          62.16,
-          63.12,
-          63.46,
-          66.43,
-          68.23,
-          62.25,
-          55.97,
+          62.76,
+          69,
+          73.63,
+          69.55,
+          75.27,
+          75.17,
+          76.79,
+          76.39,
+          70.42,
+          59.96,
+          61.18,
+          64.84,
+          61.36,
+          60.93,
+          59.21,
+          62.17,
+          63.13,
+          63.47,
+          66.44,
+          68.24,
+          62.26,
+          55.98,
           60.34,
-          65.89,
+          65.9,
           58.69,
-          57.25,
+          57.26,
           60.88,
           62.68,
           66.96,
-          66.28,
+          66.29,
           54.91,
           50.62,
-          55.16,
+          55.17,
           57.25,
           49.44,
           53.24,
@@ -734,7 +733,8 @@
           59.53,
           58.11,
           56.04,
-          47.49
+          47.49,
+          46.86
         ]
       }
     }
@@ -763,6 +763,28 @@
       "failReason": "Extension -11.24% outside 0–10%"
     },
     {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "price": 164.55,
+      "ema50": 204.81,
+      "ema20": 188.99,
+      "extensionPct": -19.66,
+      "rsi": 24.26,
+      "beta": 1.27,
+      "avgVolume": 9343750,
+      "daysToEarnings": 74,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -19.66% outside 0–10%"
+    },
+    {
       "ticker": "WSM",
       "name": "Williams-Sonoma, Inc.",
       "price": 182.39,
@@ -771,7 +793,7 @@
       "extensionPct": -18.46,
       "rsi": 24.51,
       "beta": 1.54,
-      "avgVolume": 1664200,
+      "avgVolume": 1664197,
       "daysToEarnings": 95,
       "filterChecks": {
         "price": true,
@@ -785,28 +807,6 @@
       "failReason": "Extension -18.46% outside 0–10%"
     },
     {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "price": 169.42,
-      "ema50": 206.45,
-      "ema20": 191.56,
-      "extensionPct": -17.94,
-      "rsi": 26.31,
-      "beta": 1.27,
-      "avgVolume": 8998862,
-      "daysToEarnings": 74,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -17.94% outside 0–10%"
-    },
-    {
       "ticker": "TEAM",
       "name": "Atlassian Corporation",
       "price": 122.23,
@@ -815,7 +815,7 @@
       "extensionPct": -22.92,
       "rsi": 26.88,
       "beta": 1.21,
-      "avgVolume": 3046955,
+      "avgVolume": 3046959,
       "daysToEarnings": 54,
       "filterChecks": {
         "price": true,
@@ -859,7 +859,7 @@
       "extensionPct": -42.1,
       "rsi": 27.28,
       "beta": 3.71,
-      "avgVolume": 34575085,
+      "avgVolume": 34574655,
       "daysToEarnings": 54,
       "filterChecks": {
         "price": true,
@@ -881,7 +881,7 @@
       "extensionPct": -9.87,
       "rsi": 28.47,
       "beta": 1.29,
-      "avgVolume": 20074050,
+      "avgVolume": 20074415,
       "daysToEarnings": 53,
       "filterChecks": {
         "price": true,
@@ -893,28 +893,6 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Extension -9.87% outside 0–10%"
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "price": 204.02,
-      "ema50": 234.41,
-      "ema20": 223.95,
-      "extensionPct": -12.97,
-      "rsi": 30.99,
-      "beta": 1.39,
-      "avgVolume": 4942682,
-      "daysToEarnings": 89,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $204.01 outside $20–$200"
     },
     {
       "ticker": "TROW",
@@ -969,7 +947,7 @@
       "extensionPct": -26.27,
       "rsi": 32.6,
       "beta": 2.32,
-      "avgVolume": 342298652,
+      "avgVolume": 342396347,
       "daysToEarnings": 74,
       "filterChecks": {
         "price": true,
@@ -991,7 +969,7 @@
       "extensionPct": -10.38,
       "rsi": 32.87,
       "beta": 1.23,
-      "avgVolume": 6628156,
+      "avgVolume": 6628209,
       "daysToEarnings": 33,
       "filterChecks": {
         "price": true,
@@ -1003,72 +981,6 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Extension -10.38% outside 0–10%"
-    },
-    {
-      "ticker": "ALGN",
-      "name": "Align Technology, Inc.",
-      "price": 144.96,
-      "ema50": 157.63,
-      "ema20": 157.61,
-      "extensionPct": -8.04,
-      "rsi": 32.93,
-      "beta": 1.68,
-      "avgVolume": 876870,
-      "daysToEarnings": 53,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": false,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Avg volume 876,870 not above 1M"
-    },
-    {
-      "ticker": "ALB",
-      "name": "Albemarle Corporation",
-      "price": 78.16,
-      "ema50": 93.34,
-      "ema20": 84.79,
-      "extensionPct": -16.26,
-      "rsi": 33.61,
-      "beta": 1.37,
-      "avgVolume": 2108000,
-      "daysToEarnings": 60,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -16.26% outside 0–10%"
-    },
-    {
-      "ticker": "BA",
-      "name": "Boeing Company (The)",
-      "price": 158.04,
-      "ema50": 176.27,
-      "ema20": 167.45,
-      "extensionPct": -10.34,
-      "rsi": 33.89,
-      "beta": 1.32,
-      "avgVolume": 6633635,
-      "daysToEarnings": 45,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -10.34% outside 0–10%"
     },
     {
       "ticker": "STT",
@@ -1093,16 +1005,38 @@
       "failReason": "Extension -7.54% outside 0–10%"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. - New York Re",
-      "price": 1247.01,
-      "ema50": 1475.3,
-      "ema20": 1361.23,
-      "extensionPct": -15.47,
-      "rsi": 35.14,
+      "ticker": "ALB",
+      "name": "Albemarle Corporation",
+      "price": 78.61,
+      "ema50": 92.75,
+      "ema20": 84.21,
+      "extensionPct": -15.25,
+      "rsi": 34.74,
       "beta": 1.37,
-      "avgVolume": 1862313,
-      "daysToEarnings": 46,
+      "avgVolume": 2120576,
+      "daysToEarnings": 60,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -15.25% outside 0–10%"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "price": 207.89,
+      "ema50": 233.37,
+      "ema20": 222.42,
+      "extensionPct": -10.92,
+      "rsi": 35.09,
+      "beta": 1.39,
+      "avgVolume": 5217495,
+      "daysToEarnings": 89,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1111,19 +1045,19 @@
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $1247.01 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $207.89 outside $20–$200"
     },
     {
       "ticker": "BLK",
       "name": "BlackRock, Inc.",
-      "price": 1091.06,
-      "ema50": 1142.08,
-      "ema20": 1148.08,
-      "extensionPct": -4.47,
-      "rsi": 35.85,
+      "price": 1087.12,
+      "ema50": 1139.9,
+      "ema20": 1142.27,
+      "extensionPct": -4.63,
+      "rsi": 35.17,
       "beta": 1.36,
-      "avgVolume": 634366,
+      "avgVolume": 650270,
       "daysToEarnings": 33,
       "filterChecks": {
         "price": false,
@@ -1133,19 +1067,19 @@
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $1091.06 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $1087.12 outside $20–$200"
     },
     {
       "ticker": "CAT",
       "name": "Caterpillar, Inc.",
-      "price": 530.2,
-      "ema50": 637.2,
-      "ema20": 576.74,
-      "extensionPct": -16.79,
-      "rsi": 35.92,
+      "price": 530,
+      "ema50": 633.02,
+      "ema20": 572.28,
+      "extensionPct": -16.27,
+      "rsi": 35.88,
       "beta": 1.65,
-      "avgVolume": 3394734,
+      "avgVolume": 3443778,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": false,
@@ -1155,8 +1089,8 @@
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $530.20 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $530.00 outside $20–$200"
     },
     {
       "ticker": "ZBRA",
@@ -1181,28 +1115,6 @@
       "failReason": "Price $307.62 outside $20–$200"
     },
     {
-      "ticker": "APTV",
-      "name": "Aptiv PLC",
-      "price": 35.87,
-      "ema50": 40.58,
-      "ema20": 37.93,
-      "extensionPct": -11.61,
-      "rsi": 36.56,
-      "beta": 1.33,
-      "avgVolume": 3729714,
-      "daysToEarnings": 51,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -11.61% outside 0–10%"
-    },
-    {
       "ticker": "SMCI",
       "name": "Super Micro Computer, Inc.",
       "price": 21.58,
@@ -1211,7 +1123,7 @@
       "extensionPct": -24.5,
       "rsi": 36.61,
       "beta": 2.27,
-      "avgVolume": 37563570,
+      "avgVolume": 37561711,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": true,
@@ -1225,6 +1137,72 @@
       "failReason": "Extension -24.50% outside 0–10%"
     },
     {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "price": 97.53,
+      "ema50": 130.71,
+      "ema20": 109.32,
+      "extensionPct": -25.39,
+      "rsi": 36.97,
+      "beta": 3.41,
+      "avgVolume": 10756308,
+      "daysToEarnings": 61,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -25.39% outside 0–10%"
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing Company (The)",
+      "price": 159.87,
+      "ema50": 175.63,
+      "ema20": 166.73,
+      "extensionPct": -8.97,
+      "rsi": 37.17,
+      "beta": 1.32,
+      "avgVolume": 6675532,
+      "daysToEarnings": 45,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -8.97% outside 0–10%"
+    },
+    {
+      "ticker": "APO",
+      "name": "Apollo Global Management, Inc. ",
+      "price": 110.85,
+      "ema50": 119.29,
+      "ema20": 118.31,
+      "extensionPct": -7.08,
+      "rsi": 37.18,
+      "beta": 1.46,
+      "avgVolume": 3480848,
+      "daysToEarnings": 58,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -7.08% outside 0–10%"
+    },
+    {
       "ticker": "FDX",
       "name": "FedEx Corporation",
       "price": 297.66,
@@ -1233,7 +1211,7 @@
       "extensionPct": -4.34,
       "rsi": 37.29,
       "beta": 1.3,
-      "avgVolume": 1204329,
+      "avgVolume": 1204335,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": false,
@@ -1247,6 +1225,28 @@
       "failReason": "Price $297.66 outside $20–$200"
     },
     {
+      "ticker": "ALGN",
+      "name": "Align Technology, Inc.",
+      "price": 147.63,
+      "ema50": 157.24,
+      "ema20": 156.66,
+      "extensionPct": -6.11,
+      "rsi": 37.36,
+      "beta": 1.68,
+      "avgVolume": 888685,
+      "daysToEarnings": 53,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": false,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Avg volume 888,685 not above 1M"
+    },
+    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "price": 97.18,
@@ -1255,7 +1255,7 @@
       "extensionPct": -17.99,
       "rsi": 37.37,
       "beta": 1.81,
-      "avgVolume": 30564318,
+      "avgVolume": 30565050,
       "daysToEarnings": 2,
       "filterChecks": {
         "price": true,
@@ -1277,7 +1277,7 @@
       "extensionPct": -9.05,
       "rsi": 37.43,
       "beta": 1.29,
-      "avgVolume": 2612246,
+      "avgVolume": 2612261,
       "daysToEarnings": 38,
       "filterChecks": {
         "price": false,
@@ -1291,26 +1291,70 @@
       "failReason": "Price $792.53 outside $20–$200"
     },
     {
-      "ticker": "CIEN",
-      "name": "Ciena Corporation",
-      "price": 233.57,
-      "ema50": 301.37,
-      "ema20": 271.75,
-      "extensionPct": -22.5,
-      "rsi": 38.01,
-      "beta": 1.39,
-      "avgVolume": 2927800,
-      "daysToEarnings": 89,
+      "ticker": "BEN",
+      "name": "Franklin Templeton, Inc.",
+      "price": 31.72,
+      "ema50": 33.43,
+      "ema20": 33.61,
+      "extensionPct": -5.1,
+      "rsi": 37.55,
+      "beta": 1.55,
+      "avgVolume": 3420590,
+      "daysToEarnings": 48,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -5.10% outside 0–10%"
+    },
+    {
+      "ticker": "CARR",
+      "name": "Carrier Global Corporation",
+      "price": 50.17,
+      "ema50": 54.56,
+      "ema20": 53.4,
+      "extensionPct": -8.05,
+      "rsi": 37.84,
+      "beta": 1.31,
+      "avgVolume": 7420589,
+      "daysToEarnings": 54,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -8.05% outside 0–10%"
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "price": 229.44,
+      "ema50": 243.5,
+      "ema20": 243.18,
+      "extensionPct": -5.77,
+      "rsi": 37.98,
+      "beta": 1.24,
+      "avgVolume": 1892034,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": false,
         "beta": true,
         "volume": true,
         "extension": false,
-        "rsi": true,
+        "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $233.57 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $229.44 outside $20–$200"
     },
     {
       "ticker": "EBAY",
@@ -1333,50 +1377,6 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Extension -6.82% outside 0–10%"
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "price": 296.9,
-      "ema50": 376.02,
-      "ema20": 335.3,
-      "extensionPct": -21.04,
-      "rsi": 38.22,
-      "beta": 1.71,
-      "avgVolume": 8185398,
-      "daysToEarnings": 61,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $296.90 outside $20–$200"
-    },
-    {
-      "ticker": "BLDR",
-      "name": "Builders FirstSource, Inc.",
-      "price": 53.09,
-      "ema50": 59.49,
-      "ema20": 58.23,
-      "extensionPct": -10.76,
-      "rsi": 38.23,
-      "beta": 1.45,
-      "avgVolume": 1682428,
-      "daysToEarnings": 68,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -10.76% outside 0–10%"
     },
     {
       "ticker": "TRMB",
@@ -1445,28 +1445,6 @@
       "failReason": "Price $208.88 outside $20–$200"
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase Global, Inc.",
-      "price": 100.59,
-      "ema50": 132.08,
-      "ema20": 110.56,
-      "extensionPct": -23.84,
-      "rsi": 38.58,
-      "beta": 3.41,
-      "avgVolume": 10760941,
-      "daysToEarnings": 61,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -23.84% outside 0–10%"
-    },
-    {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "price": 349.17,
@@ -1475,7 +1453,7 @@
       "extensionPct": -8.08,
       "rsi": 38.61,
       "beta": 1.71,
-      "avgVolume": 35198555,
+      "avgVolume": 35198297,
       "daysToEarnings": 46,
       "filterChecks": {
         "price": false,
@@ -1497,7 +1475,7 @@
       "extensionPct": -13.33,
       "rsi": 38.63,
       "beta": 1.75,
-      "avgVolume": 2657040,
+      "avgVolume": 2657150,
       "daysToEarnings": 73,
       "filterChecks": {
         "price": true,
@@ -1511,72 +1489,6 @@
       "failReason": "Extension -13.33% outside 0–10%"
     },
     {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "price": 152.12,
-      "ema50": 199.91,
-      "ema20": 172.07,
-      "extensionPct": -23.91,
-      "rsi": 38.65,
-      "beta": 3.98,
-      "avgVolume": 5840851,
-      "daysToEarnings": 53,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -23.91% outside 0–10%"
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "price": 230.95,
-      "ema50": 244.08,
-      "ema20": 244.63,
-      "extensionPct": -5.38,
-      "rsi": 38.86,
-      "beta": 1.24,
-      "avgVolume": 1853789,
-      "daysToEarnings": 75,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $230.95 outside $20–$200"
-    },
-    {
-      "ticker": "APO",
-      "name": "Apollo Global Management, Inc. ",
-      "price": 112.24,
-      "ema50": 119.63,
-      "ema20": 119.09,
-      "extensionPct": -6.18,
-      "rsi": 38.86,
-      "beta": 1.46,
-      "avgVolume": 3328210,
-      "daysToEarnings": 58,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -6.18% outside 0–10%"
-    },
-    {
       "ticker": "LEN",
       "name": "Lennar Corporation",
       "price": 75.91,
@@ -1585,7 +1497,7 @@
       "extensionPct": -7.29,
       "rsi": 39.02,
       "beta": 1.38,
-      "avgVolume": 3661486,
+      "avgVolume": 3661516,
       "daysToEarnings": 4,
       "filterChecks": {
         "price": true,
@@ -1599,6 +1511,28 @@
       "failReason": "Extension -7.29% outside 0–10%"
     },
     {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "price": 165.35,
+      "ema50": 202.85,
+      "ema20": 181.92,
+      "extensionPct": -18.49,
+      "rsi": 39.17,
+      "beta": 1.59,
+      "avgVolume": 5797829,
+      "daysToEarnings": 61,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -18.49% outside 0–10%"
+    },
+    {
       "ticker": "HOOD",
       "name": "Robinhood Markets, Inc.",
       "price": 67.13,
@@ -1607,7 +1541,7 @@
       "extensionPct": -18.23,
       "rsi": 39.18,
       "beta": 2.57,
-      "avgVolume": 20638821,
+      "avgVolume": 20640569,
       "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
@@ -1621,16 +1555,16 @@
       "failReason": "Extension -18.23% outside 0–10%"
     },
     {
-      "ticker": "BX",
-      "name": "Blackstone Inc.",
-      "price": 112.44,
-      "ema50": 119.46,
-      "ema20": 118.98,
-      "extensionPct": -5.88,
-      "rsi": 39.3,
-      "beta": 1.51,
-      "avgVolume": 4097071,
-      "daysToEarnings": 47,
+      "ticker": "APTV",
+      "name": "Aptiv PLC",
+      "price": 36.34,
+      "ema50": 40.42,
+      "ema20": 37.78,
+      "extensionPct": -10.09,
+      "rsi": 39.41,
+      "beta": 1.33,
+      "avgVolume": 3795561,
+      "daysToEarnings": 51,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1639,8 +1573,8 @@
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -5.88% outside 0–10%"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -10.09% outside 0–10%"
     },
     {
       "ticker": "LRCX",
@@ -1651,7 +1585,7 @@
       "extensionPct": -20.45,
       "rsi": 39.42,
       "beta": 2.05,
-      "avgVolume": 13103707,
+      "avgVolume": 13104525,
       "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
@@ -1673,7 +1607,7 @@
       "extensionPct": -12.91,
       "rsi": 39.62,
       "beta": 1.42,
-      "avgVolume": 16666286,
+      "avgVolume": 16666385,
       "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
@@ -1687,16 +1621,16 @@
       "failReason": "Extension -12.91% outside 0–10%"
     },
     {
-      "ticker": "CMI",
-      "name": "Cummins Inc.",
-      "price": 422.62,
-      "ema50": 475.34,
-      "ema20": 443.34,
-      "extensionPct": -11.09,
-      "rsi": 39.76,
-      "beta": 1.27,
-      "avgVolume": 1603232,
-      "daysToEarnings": 54,
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "price": 300.8,
+      "ema50": 386.32,
+      "ema20": 343.11,
+      "extensionPct": -22.14,
+      "rsi": 39.72,
+      "beta": 1.51,
+      "avgVolume": 10476690,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1705,30 +1639,8 @@
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $422.62 outside $20–$200"
-    },
-    {
-      "ticker": "ADI",
-      "name": "Analog Devices, Inc.",
-      "price": 327.89,
-      "ema50": 373.98,
-      "ema20": 357.51,
-      "extensionPct": -12.32,
-      "rsi": 40.25,
-      "beta": 1.3,
-      "avgVolume": 5605391,
-      "daysToEarnings": 67,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $327.89 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $300.80 outside $20–$200"
     },
     {
       "ticker": "ISRG",
@@ -1751,50 +1663,6 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Price $402.67 outside $20–$200"
-    },
-    {
-      "ticker": "CARR",
-      "name": "Carrier Global Corporation",
-      "price": 51.2,
-      "ema50": 54.74,
-      "ema20": 53.74,
-      "extensionPct": -6.47,
-      "rsi": 40.58,
-      "beta": 1.31,
-      "avgVolume": 6662576,
-      "daysToEarnings": 54,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -6.47% outside 0–10%"
-    },
-    {
-      "ticker": "BEN",
-      "name": "Franklin Templeton, Inc.",
-      "price": 32.34,
-      "ema50": 33.5,
-      "ema20": 33.81,
-      "extensionPct": -3.45,
-      "rsi": 40.66,
-      "beta": 1.55,
-      "avgVolume": 3331694,
-      "daysToEarnings": 48,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -3.45% outside 0–10%"
     },
     {
       "ticker": "EMR",
@@ -1827,7 +1695,7 @@
       "extensionPct": -22.76,
       "rsi": 40.71,
       "beta": 2.44,
-      "avgVolume": 109203435,
+      "avgVolume": 109221073,
       "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
@@ -1841,16 +1709,60 @@
       "failReason": "Extension -22.76% outside 0–10%"
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 407.45,
-      "ema50": 490.26,
-      "ema20": 456.51,
-      "extensionPct": -16.89,
-      "rsi": 41.05,
-      "beta": 2.57,
-      "avgVolume": 38296402,
-      "daysToEarnings": 52,
+      "ticker": "BLDR",
+      "name": "Builders FirstSource, Inc.",
+      "price": 54.09,
+      "ema50": 59.28,
+      "ema20": 57.83,
+      "extensionPct": -8.76,
+      "rsi": 40.79,
+      "beta": 1.45,
+      "avgVolume": 1740629,
+      "daysToEarnings": 68,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -8.76% outside 0–10%"
+    },
+    {
+      "ticker": "BX",
+      "name": "Blackstone Inc.",
+      "price": 113.25,
+      "ema50": 119.22,
+      "ema20": 118.43,
+      "extensionPct": -5,
+      "rsi": 40.88,
+      "beta": 1.51,
+      "avgVolume": 4113182,
+      "daysToEarnings": 47,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -5.00% outside 0–10%"
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena Corporation",
+      "price": 243.01,
+      "ema50": 299.1,
+      "ema20": 269.01,
+      "extensionPct": -18.75,
+      "rsi": 40.99,
+      "beta": 1.39,
+      "avgVolume": 3308496,
+      "daysToEarnings": 89,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1859,8 +1771,52 @@
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $407.45 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $243.01 outside $20–$200"
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins Inc.",
+      "price": 425.55,
+      "ema50": 473.4,
+      "ema20": 441.65,
+      "extensionPct": -10.11,
+      "rsi": 41.04,
+      "beta": 1.27,
+      "avgVolume": 1593023,
+      "daysToEarnings": 54,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $425.55 outside $20–$200"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "price": 156.95,
+      "ema50": 198.27,
+      "ema20": 170.63,
+      "extensionPct": -20.84,
+      "rsi": 41.05,
+      "beta": 3.98,
+      "avgVolume": 5833669,
+      "daysToEarnings": 53,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -20.84% outside 0–10%"
     },
     {
       "ticker": "HPE",
@@ -1871,7 +1827,7 @@
       "extensionPct": -15.57,
       "rsi": 41.14,
       "beta": 1.52,
-      "avgVolume": 20893167,
+      "avgVolume": 20893557,
       "daysToEarnings": 80,
       "filterChecks": {
         "price": true,
@@ -1915,7 +1871,7 @@
       "extensionPct": -15.86,
       "rsi": 41.45,
       "beta": 1.26,
-      "avgVolume": 8311580,
+      "avgVolume": 8311977,
       "daysToEarnings": 45,
       "filterChecks": {
         "price": true,
@@ -1959,7 +1915,7 @@
       "extensionPct": -10.76,
       "rsi": 41.52,
       "beta": 1.55,
-      "avgVolume": 2180195,
+      "avgVolume": 2180204,
       "daysToEarnings": 82,
       "filterChecks": {
         "price": true,
@@ -1981,7 +1937,7 @@
       "extensionPct": -11.01,
       "rsi": 41.68,
       "beta": 1.37,
-      "avgVolume": 1097423,
+      "avgVolume": 1097424,
       "daysToEarnings": 4,
       "filterChecks": {
         "price": false,
@@ -2017,6 +1973,28 @@
       "failReason": "Extension -16.04% outside 0–10%"
     },
     {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "price": 309.87,
+      "ema50": 373.45,
+      "ema20": 332.88,
+      "extensionPct": -17.02,
+      "rsi": 41.87,
+      "beta": 1.71,
+      "avgVolume": 8082191,
+      "daysToEarnings": 61,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $309.87 outside $20–$200"
+    },
+    {
       "ticker": "JCI",
       "name": "Johnson Controls International ",
       "price": 134.19,
@@ -2025,7 +2003,7 @@
       "extensionPct": -5.58,
       "rsi": 42.43,
       "beta": 1.3,
-      "avgVolume": 4541416,
+      "avgVolume": 4541422,
       "daysToEarnings": 53,
       "filterChecks": {
         "price": true,
@@ -2047,7 +2025,7 @@
       "extensionPct": -8.11,
       "rsi": 42.47,
       "beta": 1.39,
-      "avgVolume": 583192,
+      "avgVolume": 583205,
       "daysToEarnings": 75,
       "filterChecks": {
         "price": false,
@@ -2105,28 +2083,6 @@
       "failReason": "Extension -3.47% outside 0–10%"
     },
     {
-      "ticker": "DDOG",
-      "name": "Datadog, Inc.",
-      "price": 174.41,
-      "ema50": 204.37,
-      "ema20": 183.67,
-      "extensionPct": -14.66,
-      "rsi": 42.72,
-      "beta": 1.59,
-      "avgVolume": 5005234,
-      "daysToEarnings": 61,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -14.66% outside 0–10%"
-    },
-    {
       "ticker": "PLD",
       "name": "Prologis, Inc.",
       "price": 125.28,
@@ -2157,7 +2113,7 @@
       "extensionPct": -2.45,
       "rsi": 42.77,
       "beta": 1.28,
-      "avgVolume": 9827375,
+      "avgVolume": 9827551,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": true,
@@ -2171,26 +2127,26 @@
       "failReason": "Extension -2.45% outside 0–10%"
     },
     {
-      "ticker": "APH",
-      "name": "Amphenol Corporation",
-      "price": 73.26,
-      "ema50": 78.53,
-      "ema20": 77.52,
-      "extensionPct": -6.71,
-      "rsi": 42.86,
-      "beta": 1.27,
-      "avgVolume": 14452224,
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. - New York Re",
+      "price": 1313.11,
+      "ema50": 1468.96,
+      "ema20": 1356.65,
+      "extensionPct": -10.61,
+      "rsi": 42.85,
+      "beta": 1.37,
+      "avgVolume": 1859261,
       "daysToEarnings": 46,
       "filterChecks": {
-        "price": true,
+        "price": false,
         "beta": true,
         "volume": true,
         "extension": false,
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -6.71% outside 0–10%"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $1313.11 outside $20–$200"
     },
     {
       "ticker": "QCOM",
@@ -2237,6 +2193,28 @@
       "failReason": "Extension -4.01% outside 0–10%"
     },
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 420.28,
+      "ema50": 487.52,
+      "ema20": 453.06,
+      "extensionPct": -13.79,
+      "rsi": 43.22,
+      "beta": 2.57,
+      "avgVolume": 36733900,
+      "daysToEarnings": 52,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $420.28 outside $20–$200"
+    },
+    {
       "ticker": "FIX",
       "name": "Comfort Systems USA, Inc.",
       "price": 1098.47,
@@ -2245,7 +2223,7 @@
       "extensionPct": -13.03,
       "rsi": 43.31,
       "beta": 1.66,
-      "avgVolume": 525770,
+      "avgVolume": 525772,
       "daysToEarnings": 68,
       "filterChecks": {
         "price": false,
@@ -2267,7 +2245,7 @@
       "extensionPct": -4.31,
       "rsi": 43.36,
       "beta": 2.52,
-      "avgVolume": 6147861,
+      "avgVolume": 6147484,
       "daysToEarnings": 79,
       "filterChecks": {
         "price": true,
@@ -2281,26 +2259,26 @@
       "failReason": "Extension -4.31% outside 0–10%"
     },
     {
-      "ticker": "DAL",
-      "name": "Delta Air Lines, Inc.",
-      "price": 80.16,
-      "ema50": 83,
-      "ema20": 82.86,
-      "extensionPct": -3.42,
-      "rsi": 43.61,
-      "beta": 1.39,
-      "avgVolume": 4926811,
-      "daysToEarnings": 32,
+      "ticker": "ADI",
+      "name": "Analog Devices, Inc.",
+      "price": 338.61,
+      "ema50": 372.6,
+      "ema20": 355.71,
+      "extensionPct": -9.12,
+      "rsi": 43.57,
+      "beta": 1.3,
+      "avgVolume": 5700214,
+      "daysToEarnings": 67,
       "filterChecks": {
-        "price": true,
+        "price": false,
         "beta": true,
         "volume": true,
         "extension": false,
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -3.42% outside 0–10%"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $338.61 outside $20–$200"
     },
     {
       "ticker": "ROK",
@@ -2311,7 +2289,7 @@
       "extensionPct": -5.33,
       "rsi": 43.92,
       "beta": 1.53,
-      "avgVolume": 1041787,
+      "avgVolume": 1041780,
       "daysToEarnings": 54,
       "filterChecks": {
         "price": false,
@@ -2333,7 +2311,7 @@
       "extensionPct": -15.64,
       "rsi": 44.06,
       "beta": 2.23,
-      "avgVolume": 4007119,
+      "avgVolume": 4007302,
       "daysToEarnings": 45,
       "filterChecks": {
         "price": false,
@@ -2345,6 +2323,28 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Price $509.54 outside $20–$200"
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories Inte",
+      "price": 326.71,
+      "ema50": 328.42,
+      "ema20": 339.86,
+      "extensionPct": -0.52,
+      "rsi": 44.2,
+      "beta": 1.33,
+      "avgVolume": 891681,
+      "daysToEarnings": 67,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": false,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $326.71 outside $20–$200"
     },
     {
       "ticker": "TER",
@@ -2369,138 +2369,6 @@
       "failReason": "Price $225.77 outside $20–$200"
     },
     {
-      "ticker": "DHI",
-      "name": "D.R. Horton, Inc.",
-      "price": 143.23,
-      "ema50": 146.39,
-      "ema20": 147.8,
-      "extensionPct": -2.16,
-      "rsi": 44.27,
-      "beta": 1.34,
-      "avgVolume": 2364388,
-      "daysToEarnings": 38,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -2.16% outside 0–10%"
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc.",
-      "price": 329.99,
-      "ema50": 389.8,
-      "ema20": 347.57,
-      "extensionPct": -15.34,
-      "rsi": 44.37,
-      "beta": 1.51,
-      "avgVolume": 10188270,
-      "daysToEarnings": 75,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $329.99 outside $20–$200"
-    },
-    {
-      "ticker": "DASH",
-      "name": "DoorDash, Inc.",
-      "price": 166.38,
-      "ema50": 177.59,
-      "ema20": 171.6,
-      "extensionPct": -6.31,
-      "rsi": 44.41,
-      "beta": 1.97,
-      "avgVolume": 5036175,
-      "daysToEarnings": 67,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -6.31% outside 0–10%"
-    },
-    {
-      "ticker": "ARES",
-      "name": "Ares Management Corporation",
-      "price": 128.25,
-      "ema50": 130.26,
-      "ema20": 132.82,
-      "extensionPct": -1.54,
-      "rsi": 44.52,
-      "beta": 1.47,
-      "avgVolume": 1863196,
-      "daysToEarnings": 54,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension -1.54% outside 0–10%"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 249.89,
-      "ema50": 256.45,
-      "ema20": 256.65,
-      "extensionPct": -2.56,
-      "rsi": 44.55,
-      "beta": 1.46,
-      "avgVolume": 42766781,
-      "daysToEarnings": 54,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $249.89 outside $20–$200"
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories Inte",
-      "price": 327.65,
-      "ema50": 328.5,
-      "ema20": 341.24,
-      "extensionPct": -0.26,
-      "rsi": 44.59,
-      "beta": 1.33,
-      "avgVolume": 911336,
-      "daysToEarnings": 67,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": false,
-        "extension": false,
-        "rsi": true,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $327.65 outside $20–$200"
-    },
-    {
       "ticker": "VST",
       "name": "Vistra Corp.",
       "price": 125.45,
@@ -2523,6 +2391,28 @@
       "failReason": "Extension -6.51% outside 0–10%"
     },
     {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "price": 143.67,
+      "ema50": 146.29,
+      "ema20": 147.41,
+      "extensionPct": -1.79,
+      "rsi": 44.92,
+      "beta": 1.34,
+      "avgVolume": 2380627,
+      "daysToEarnings": 38,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -1.79% outside 0–10%"
+    },
+    {
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc.",
       "price": 148.86,
@@ -2531,7 +2421,7 @@
       "extensionPct": -16.14,
       "rsi": 44.96,
       "beta": 2.4,
-      "avgVolume": 28944340,
+      "avgVolume": 28947676,
       "daysToEarnings": 82,
       "filterChecks": {
         "price": true,
@@ -2553,7 +2443,7 @@
       "extensionPct": -9.02,
       "rsi": 45.01,
       "beta": 2.14,
-      "avgVolume": 9632226,
+      "avgVolume": 9630788,
       "daysToEarnings": 58,
       "filterChecks": {
         "price": true,
@@ -2567,6 +2457,28 @@
       "failReason": "Extension -9.02% outside 0–10%"
     },
     {
+      "ticker": "APH",
+      "name": "Amphenol Corporation",
+      "price": 74.54,
+      "ema50": 78.38,
+      "ema20": 77.24,
+      "extensionPct": -4.9,
+      "rsi": 45.08,
+      "beta": 1.27,
+      "avgVolume": 14230566,
+      "daysToEarnings": 46,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -4.90% outside 0–10%"
+    },
+    {
       "ticker": "MCHP",
       "name": "Microchip Technology Incorporat",
       "price": 59.5,
@@ -2575,7 +2487,7 @@
       "extensionPct": -10.26,
       "rsi": 45.22,
       "beta": 1.9,
-      "avgVolume": 15481803,
+      "avgVolume": 15482048,
       "daysToEarnings": 54,
       "filterChecks": {
         "price": true,
@@ -2619,7 +2531,7 @@
       "extensionPct": -2.16,
       "rsi": 45.27,
       "beta": 1.82,
-      "avgVolume": 1381636,
+      "avgVolume": 1381638,
       "daysToEarnings": 44,
       "filterChecks": {
         "price": false,
@@ -2663,7 +2575,7 @@
       "extensionPct": -4.57,
       "rsi": 45.48,
       "beta": 1.42,
-      "avgVolume": 5049191,
+      "avgVolume": 5049202,
       "daysToEarnings": 61,
       "filterChecks": {
         "price": true,
@@ -2707,7 +2619,7 @@
       "extensionPct": -3.48,
       "rsi": 45.99,
       "beta": 1.48,
-      "avgVolume": 3646721,
+      "avgVolume": 3646727,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": true,
@@ -2721,6 +2633,28 @@
       "failReason": "Extension -3.48% outside 0–10%"
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 252.39,
+      "ema50": 256.28,
+      "ema20": 256.24,
+      "extensionPct": -1.52,
+      "rsi": 46.68,
+      "beta": 1.46,
+      "avgVolume": 42853385,
+      "daysToEarnings": 54,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $252.39 outside $20–$200"
+    },
+    {
       "ticker": "F",
       "name": "Ford Motor Company",
       "price": 11.67,
@@ -2729,7 +2663,7 @@
       "extensionPct": -3.8,
       "rsi": 46.72,
       "beta": 1.88,
-      "avgVolume": 55192535,
+      "avgVolume": 55193446,
       "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
@@ -2773,7 +2707,7 @@
       "extensionPct": -3.19,
       "rsi": 46.72,
       "beta": 1.39,
-      "avgVolume": 7877447,
+      "avgVolume": 7877530,
       "daysToEarnings": 45,
       "filterChecks": {
         "price": false,
@@ -2787,6 +2721,28 @@
       "failReason": "Price $275.85 outside $20–$200"
     },
     {
+      "ticker": "ARES",
+      "name": "Ares Management Corporation",
+      "price": 129.74,
+      "ema50": 130.24,
+      "ema20": 132.53,
+      "extensionPct": -0.39,
+      "rsi": 46.82,
+      "beta": 1.47,
+      "avgVolume": 1873388,
+      "daysToEarnings": 54,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -0.39% outside 0–10%"
+    },
+    {
       "ticker": "LITE",
       "name": "Lumentum Holdings Inc.",
       "price": 574.78,
@@ -2795,7 +2751,7 @@
       "extensionPct": -14.33,
       "rsi": 46.87,
       "beta": 1.76,
-      "avgVolume": 4338296,
+      "avgVolume": 4339438,
       "daysToEarnings": 52,
       "filterChecks": {
         "price": false,
@@ -2817,7 +2773,7 @@
       "extensionPct": -8.4,
       "rsi": 47.01,
       "beta": 1.51,
-      "avgVolume": 12507912,
+      "avgVolume": 12507797,
       "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
@@ -2839,7 +2795,7 @@
       "extensionPct": -10.15,
       "rsi": 47.58,
       "beta": 2.37,
-      "avgVolume": 6379295,
+      "avgVolume": 6379808,
       "daysToEarnings": 47,
       "filterChecks": {
         "price": false,
@@ -2883,7 +2839,7 @@
       "extensionPct": -3.61,
       "rsi": 48.31,
       "beta": 1.36,
-      "avgVolume": 4615889,
+      "avgVolume": 4615918,
       "daysToEarnings": 45,
       "filterChecks": {
         "price": true,
@@ -2905,7 +2861,7 @@
       "extensionPct": -0.39,
       "rsi": 48.36,
       "beta": 1.78,
-      "avgVolume": 1064901,
+      "avgVolume": 1064930,
       "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
@@ -2919,26 +2875,26 @@
       "failReason": "Price $205.56 outside $20–$200"
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "price": 322.66,
-      "ema50": 334.44,
-      "ema20": 324.47,
-      "extensionPct": -3.52,
-      "rsi": 48.54,
-      "beta": 1.5,
-      "avgVolume": 31539010,
-      "daysToEarnings": 81,
+      "ticker": "DASH",
+      "name": "DoorDash, Inc.",
+      "price": 172.37,
+      "ema50": 177.38,
+      "ema20": 171.68,
+      "extensionPct": -2.83,
+      "rsi": 49.61,
+      "beta": 1.97,
+      "avgVolume": 5024635,
+      "daysToEarnings": 67,
       "filterChecks": {
-        "price": false,
+        "price": true,
         "beta": true,
         "volume": true,
         "extension": false,
         "rsi": true,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $322.66 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension -2.83% outside 0–10%"
     },
     {
       "ticker": "RL",
@@ -2971,7 +2927,7 @@
       "extensionPct": -2.51,
       "rsi": 49.94,
       "beta": 1.42,
-      "avgVolume": 1326550,
+      "avgVolume": 1326553,
       "daysToEarnings": 61,
       "filterChecks": {
         "price": false,
@@ -2993,7 +2949,7 @@
       "extensionPct": -3.23,
       "rsi": 49.96,
       "beta": 1.22,
-      "avgVolume": 1697598,
+      "avgVolume": 1697601,
       "daysToEarnings": 73,
       "filterChecks": {
         "price": false,
@@ -3029,28 +2985,6 @@
       "failReason": "Price $227.78 outside $20–$200"
     },
     {
-      "ticker": "ANET",
-      "name": "Arista Networks, Inc.",
-      "price": 188.07,
-      "ema50": 187.59,
-      "ema20": 188.22,
-      "extensionPct": 0.25,
-      "rsi": 50.22,
-      "beta": 1.6,
-      "avgVolume": 7993703,
-      "daysToEarnings": 59,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": true,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "RSI 50.22 outside 38–50"
-    },
-    {
       "ticker": "SNPS",
       "name": "Synopsys, Inc.",
       "price": 435,
@@ -3073,6 +3007,28 @@
       "failReason": "Price $435.00 outside $20–$200"
     },
     {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "price": 189.56,
+      "ema50": 187.67,
+      "ema20": 188.35,
+      "extensionPct": 1.01,
+      "rsi": 51.05,
+      "beta": 1.6,
+      "avgVolume": 7778298,
+      "daysToEarnings": 59,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "RSI 51.05 outside 38–50"
+    },
+    {
       "ticker": "MGM",
       "name": "MGM Resorts International",
       "price": 33.26,
@@ -3081,7 +3037,7 @@
       "extensionPct": -0.64,
       "rsi": 51.06,
       "beta": 1.25,
-      "avgVolume": 3738911,
+      "avgVolume": 3738913,
       "daysToEarnings": 54,
       "filterChecks": {
         "price": true,
@@ -3103,7 +3059,7 @@
       "extensionPct": 0.53,
       "rsi": 51.1,
       "beta": 1.42,
-      "avgVolume": 5876348,
+      "avgVolume": 5876360,
       "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
@@ -3125,7 +3081,7 @@
       "extensionPct": -4.33,
       "rsi": 51.65,
       "beta": 2.46,
-      "avgVolume": 37998733,
+      "avgVolume": 38005815,
       "daysToEarnings": 5,
       "filterChecks": {
         "price": false,
@@ -3139,28 +3095,6 @@
       "failReason": "Price $756.75 outside $20–$200"
     },
     {
-      "ticker": "COHR",
-      "name": "Coherent Corp.",
-      "price": 239.19,
-      "ema50": 242.36,
-      "ema20": 233.35,
-      "extensionPct": -1.31,
-      "rsi": 51.76,
-      "beta": 2.16,
-      "avgVolume": 8736840,
-      "daysToEarnings": 53,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": false,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $239.19 outside $20–$200"
-    },
-    {
       "ticker": "NFLX",
       "name": "Netflix, Inc.",
       "price": 61.89,
@@ -3169,7 +3103,7 @@
       "extensionPct": -2.96,
       "rsi": 52.48,
       "beta": 1.59,
-      "avgVolume": 38595436,
+      "avgVolume": 38593786,
       "daysToEarnings": 38,
       "filterChecks": {
         "price": true,
@@ -3181,28 +3115,6 @@
       },
       "lastBarDate": "2026-12-11",
       "failReason": "Extension -2.96% outside 0–10%"
-    },
-    {
-      "ticker": "CCL",
-      "name": "Carnival Corporation Ltd.",
-      "price": 29.11,
-      "ema50": 28.02,
-      "ema20": 28.84,
-      "extensionPct": 3.88,
-      "rsi": 52.63,
-      "beta": 2.43,
-      "avgVolume": 14850119,
-      "daysToEarnings": 6,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": true,
-        "rsi": false,
-        "earnings": false
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "RSI 52.63 outside 38–50"
     },
     {
       "ticker": "MPWR",
@@ -3235,7 +3147,7 @@
       "extensionPct": 2.24,
       "rsi": 53.34,
       "beta": 1.64,
-      "avgVolume": 20156386,
+      "avgVolume": 20158694,
       "daysToEarnings": 51,
       "filterChecks": {
         "price": true,
@@ -3249,16 +3161,38 @@
       "failReason": "RSI 53.34 outside 38–50"
     },
     {
-      "ticker": "ABNB",
-      "name": "Airbnb, Inc.",
-      "price": 184.07,
-      "ema50": 176.21,
-      "ema20": 180.95,
-      "extensionPct": 4.46,
-      "rsi": 54.98,
-      "beta": 1.23,
-      "avgVolume": 4712773,
-      "daysToEarnings": 61,
+      "ticker": "CCL",
+      "name": "Carnival Corporation Ltd.",
+      "price": 29.46,
+      "ema50": 28.08,
+      "ema20": 28.9,
+      "extensionPct": 4.91,
+      "rsi": 54.5,
+      "beta": 2.43,
+      "avgVolume": 15400928,
+      "daysToEarnings": 6,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": false
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "RSI 54.50 outside 38–50"
+    },
+    {
+      "ticker": "DAL",
+      "name": "Delta Air Lines, Inc.",
+      "price": 85.58,
+      "ema50": 83.1,
+      "ema20": 83.12,
+      "extensionPct": 2.98,
+      "rsi": 54.61,
+      "beta": 1.39,
+      "avgVolume": 5107077,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -3267,8 +3201,30 @@
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "RSI 54.98 outside 38–50"
+      "lastBarDate": "2026-12-11",
+      "failReason": "RSI 54.61 outside 38–50"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 255.83,
+      "ema50": 242.91,
+      "ema20": 235.49,
+      "extensionPct": 5.32,
+      "rsi": 56.11,
+      "beta": 2.16,
+      "avgVolume": 8740040,
+      "daysToEarnings": 53,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $255.83 outside $20–$200"
     },
     {
       "ticker": "GEN",
@@ -3293,50 +3249,6 @@
       "failReason": "RSI 56.15 outside 38–50"
     },
     {
-      "ticker": "CVNA",
-      "name": "Carvana Co.",
-      "price": 74.27,
-      "ema50": 69.42,
-      "ema20": 71.85,
-      "extensionPct": 6.98,
-      "rsi": 56.26,
-      "beta": 3.61,
-      "avgVolume": 7896920,
-      "daysToEarnings": 67,
-      "filterChecks": {
-        "price": true,
-        "beta": true,
-        "volume": true,
-        "extension": true,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "RSI 56.26 outside 38–50"
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise, Inc.",
-      "price": 385.31,
-      "ema50": 383.11,
-      "ema20": 363.1,
-      "extensionPct": 0.57,
-      "rsi": 56.27,
-      "beta": 1.51,
-      "avgVolume": 1572623,
-      "daysToEarnings": 74,
-      "filterChecks": {
-        "price": false,
-        "beta": true,
-        "volume": true,
-        "extension": true,
-        "rsi": false,
-        "earnings": true
-      },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $385.31 outside $20–$200"
-    },
-    {
       "ticker": "RCL",
       "name": "Royal Caribbean Cruises Ltd.",
       "price": 330.94,
@@ -3345,7 +3257,7 @@
       "extensionPct": 6.73,
       "rsi": 56.63,
       "beta": 1.84,
-      "avgVolume": 1847954,
+      "avgVolume": 1847961,
       "daysToEarnings": 45,
       "filterChecks": {
         "price": false,
@@ -3381,6 +3293,50 @@
       "failReason": "RSI 56.68 outside 38–50"
     },
     {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 350.8,
+      "ema50": 335.08,
+      "ema20": 326.98,
+      "extensionPct": 4.69,
+      "rsi": 57.41,
+      "beta": 1.5,
+      "avgVolume": 32333926,
+      "daysToEarnings": 81,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $350.80 outside $20–$200"
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "price": 394.08,
+      "ema50": 383.56,
+      "ema20": 366.05,
+      "extensionPct": 2.74,
+      "rsi": 58.47,
+      "beta": 1.51,
+      "avgVolume": 1565176,
+      "daysToEarnings": 74,
+      "filterChecks": {
+        "price": false,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $394.08 outside $20–$200"
+    },
+    {
       "ticker": "HWM",
       "name": "Howmet Aerospace Inc.",
       "price": 234.27,
@@ -3389,7 +3345,7 @@
       "extensionPct": 4.95,
       "rsi": 58.69,
       "beta": 1.25,
-      "avgVolume": 2839148,
+      "avgVolume": 2839153,
       "daysToEarnings": 68,
       "filterChecks": {
         "price": false,
@@ -3425,6 +3381,28 @@
       "failReason": "Price $710.58 outside $20–$200"
     },
     {
+      "ticker": "ABNB",
+      "name": "Airbnb, Inc.",
+      "price": 189.61,
+      "ema50": 176.74,
+      "ema20": 181.77,
+      "extensionPct": 7.28,
+      "rsi": 60,
+      "beta": 1.23,
+      "avgVolume": 4740641,
+      "daysToEarnings": 61,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": true,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "RSI 60.00 outside 38–50"
+    },
+    {
       "ticker": "NCLH",
       "name": "Norwegian Cruise Line Holdings ",
       "price": 19.09,
@@ -3455,7 +3433,7 @@
       "extensionPct": 6.14,
       "rsi": 60.28,
       "beta": 1.37,
-      "avgVolume": 3956484,
+      "avgVolume": 3956492,
       "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
@@ -3477,7 +3455,7 @@
       "extensionPct": 9.35,
       "rsi": 61,
       "beta": 2.68,
-      "avgVolume": 11835131,
+      "avgVolume": 11832376,
       "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
@@ -3491,6 +3469,28 @@
       "failReason": "RSI 61.00 outside 38–50"
     },
     {
+      "ticker": "CVNA",
+      "name": "Carvana Co.",
+      "price": 77.97,
+      "ema50": 69.76,
+      "ema20": 72.43,
+      "extensionPct": 11.77,
+      "rsi": 61.71,
+      "beta": 3.61,
+      "avgVolume": 8195375,
+      "daysToEarnings": 67,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": false,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-11",
+      "failReason": "Extension 11.77% outside 0–10%"
+    },
+    {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "price": 687.34,
@@ -3499,7 +3499,7 @@
       "extensionPct": 7,
       "rsi": 62.53,
       "beta": 1.26,
-      "avgVolume": 15254511,
+      "avgVolume": 15254749,
       "daysToEarnings": 46,
       "filterChecks": {
         "price": false,
@@ -3537,13 +3537,13 @@
     {
       "ticker": "APP",
       "name": "Applovin Corporation",
-      "price": 438.37,
-      "ema50": 362.24,
-      "ema20": 395.41,
-      "extensionPct": 21.02,
-      "rsi": 65.09,
+      "price": 448.53,
+      "ema50": 365.67,
+      "ema20": 400.46,
+      "extensionPct": 22.66,
+      "rsi": 66.94,
       "beta": 2.21,
-      "avgVolume": 4784504,
+      "avgVolume": 4871877,
       "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
@@ -3553,30 +3553,30 @@
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Price $438.37 outside $20–$200"
+      "lastBarDate": "2026-12-11",
+      "failReason": "Price $448.53 outside $20–$200"
     },
     {
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
-      "price": 132.41,
-      "ema50": 119.29,
-      "ema20": 126.57,
-      "extensionPct": 11,
-      "rsi": 72.09,
+      "price": 131.7,
+      "ema50": 119.78,
+      "ema20": 127.06,
+      "extensionPct": 9.96,
+      "rsi": 69.37,
       "beta": 1.35,
-      "avgVolume": 12824232,
+      "avgVolume": 12968871,
       "daysToEarnings": 51,
       "filterChecks": {
         "price": true,
         "beta": true,
         "volume": true,
-        "extension": false,
+        "extension": true,
         "rsi": false,
         "earnings": true
       },
-      "lastBarDate": "2026-12-10",
-      "failReason": "Extension 11.00% outside 0–10%"
+      "lastBarDate": "2026-12-11",
+      "failReason": "RSI 69.37 outside 38–50"
     },
     {
       "ticker": "WBD",
