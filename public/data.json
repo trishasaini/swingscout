@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:50:34.345Z",
+  "generatedAt": "2026-12-16T20:01:27.226Z",
   "dataAsOf": "2026-12-15",
   "demo": false,
   "marketHealth": {
@@ -12,8 +12,8 @@
   "universeCount": 517,
   "counts": {
     "passed": 2,
-    "rejected": 128,
-    "excludedLowBeta": 375,
+    "rejected": 129,
+    "excludedLowBeta": 374,
     "errors": 12
   },
   "results": [
@@ -546,7 +546,7 @@
           "high": 178.03,
           "low": 173.55,
           "close": 175.58,
-          "volume": 1613558
+          "volume": 1613557
         }
       ],
       "series": {
@@ -1267,7 +1267,7 @@
           "high": 187.83,
           "low": 180.03,
           "close": 180.12,
-          "volume": 5817912
+          "volume": 5817911
         }
       ],
       "series": {
@@ -2328,7 +2328,7 @@
       "extensionPct": -20.9,
       "rsi": 35.79,
       "beta": 2.57,
-      "avgVolume": 19884671,
+      "avgVolume": 19884646,
       "daysToEarnings": 56,
       "filterChecks": {
         "price": true,
@@ -2526,7 +2526,7 @@
       "extensionPct": -25.93,
       "rsi": 37.42,
       "beta": 2.44,
-      "avgVolume": 107784918,
+      "avgVolume": 107784913,
       "daysToEarnings": 43,
       "filterChecks": {
         "price": true,
@@ -2724,7 +2724,7 @@
       "extensionPct": -21.42,
       "rsi": 39.33,
       "beta": 1.51,
-      "avgVolume": 10290576,
+      "avgVolume": 10290461,
       "daysToEarnings": 71,
       "filterChecks": {
         "price": false,
@@ -2988,7 +2988,7 @@
       "extensionPct": -19.77,
       "rsi": 41.7,
       "beta": 3.98,
-      "avgVolume": 5729518,
+      "avgVolume": 5729517,
       "daysToEarnings": 49,
       "filterChecks": {
         "price": true,
@@ -3010,7 +3010,7 @@
       "extensionPct": -2.03,
       "rsi": 41.88,
       "beta": 1.33,
-      "avgVolume": 901700,
+      "avgVolume": 901345,
       "daysToEarnings": 63,
       "filterChecks": {
         "price": false,
@@ -3164,7 +3164,7 @@
       "extensionPct": -5.89,
       "rsi": 42.39,
       "beta": 1.88,
-      "avgVolume": 56431648,
+      "avgVolume": 56431188,
       "daysToEarnings": 56,
       "filterChecks": {
         "price": false,
@@ -3538,7 +3538,7 @@
       "extensionPct": -1.99,
       "rsi": 45.53,
       "beta": 1.46,
-      "avgVolume": 42691035,
+      "avgVolume": 42685152,
       "daysToEarnings": 50,
       "filterChecks": {
         "price": false,
@@ -3794,6 +3794,28 @@
       "failReason": "Price $329.15 outside $20–$200"
     },
     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 108.32,
+      "ema50": 117.38,
+      "ema20": 105.89,
+      "extensionPct": -7.72,
+      "rsi": 49.49,
+      "beta": 1.81,
+      "avgVolume": 36813860,
+      "daysToEarnings": 85,
+      "filterChecks": {
+        "price": true,
+        "beta": true,
+        "volume": true,
+        "extension": false,
+        "rsi": true,
+        "earnings": true
+      },
+      "lastBarDate": "2026-12-15",
+      "failReason": "Extension -7.72% outside 0–10%"
+    },
+    {
       "ticker": "PLD",
       "name": "Prologis, Inc.",
       "price": 127.22,
@@ -3846,7 +3868,7 @@
       "extensionPct": -7.06,
       "rsi": 50.24,
       "beta": 1.59,
-      "avgVolume": 6118110,
+      "avgVolume": 6117870,
       "daysToEarnings": 57,
       "filterChecks": {
         "price": true,
@@ -4176,7 +4198,7 @@
       "extensionPct": 7.53,
       "rsi": 61.13,
       "beta": 1.35,
-      "avgVolume": 13293780,
+      "avgVolume": 13293763,
       "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
@@ -5485,11 +5507,6 @@
       "beta": 0.94
     },
     {
-      "ticker": "NDSN",
-      "name": "Nordson Corporation",
-      "beta": 0.98
-    },
-    {
       "ticker": "NEE",
       "name": "NextEra Energy, Inc.",
       "beta": 0.59
@@ -6197,8 +6214,8 @@
       "reason": "insufficient bars (32)"
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
       "reason": "missing Beta from yfinance"
     },
     {
