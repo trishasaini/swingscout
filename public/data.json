@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:47:27.158Z",
+  "generatedAt": "2026-12-26T16:09:26.681Z",
   "dataAsOf": "2026-12-24",
   "demo": false,
   "marketHealth": {
@@ -28,7 +28,7 @@
       "rsi": 24.92,
       "beta": 1.38,
       "avgVolume": 6007388,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -50,7 +50,7 @@
       "rsi": 26.92,
       "beta": 1.27,
       "avgVolume": 10220291,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -72,7 +72,7 @@
       "rsi": 29.63,
       "beta": 1.54,
       "avgVolume": 1542984,
-      "daysToEarnings": 82,
+      "daysToEarnings": 81,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -94,7 +94,7 @@
       "rsi": 32.82,
       "beta": 1.45,
       "avgVolume": 2098234,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -116,7 +116,7 @@
       "rsi": 34.78,
       "beta": 1.3,
       "avgVolume": 5432085,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -138,7 +138,7 @@
       "rsi": 36.15,
       "beta": 1.34,
       "avgVolume": 2499968,
-      "daysToEarnings": 25,
+      "daysToEarnings": 24,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -160,7 +160,7 @@
       "rsi": 37.25,
       "beta": 1.42,
       "avgVolume": 1888827,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -182,7 +182,7 @@
       "rsi": 38.46,
       "beta": 1.24,
       "avgVolume": 1914230,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -204,7 +204,7 @@
       "rsi": 39.59,
       "beta": 1.21,
       "avgVolume": 2691620,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -226,7 +226,7 @@
       "rsi": 40.73,
       "beta": 3.71,
       "avgVolume": 38535349,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -248,7 +248,7 @@
       "rsi": 41.61,
       "beta": 1.71,
       "avgVolume": 7221309,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -270,7 +270,7 @@
       "rsi": 41.63,
       "beta": 2.05,
       "avgVolume": 12110353,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -292,7 +292,7 @@
       "rsi": 41.93,
       "beta": 1.2,
       "avgVolume": 1094941,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -314,7 +314,7 @@
       "rsi": 42.61,
       "beta": 1.55,
       "avgVolume": 3415896,
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -336,7 +336,7 @@
       "rsi": 42.78,
       "beta": 1.42,
       "avgVolume": 1297101,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -358,7 +358,7 @@
       "rsi": 43.34,
       "beta": 1.68,
       "avgVolume": 743065,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -380,7 +380,7 @@
       "rsi": 43.5,
       "beta": 1.33,
       "avgVolume": 597744,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -402,7 +402,7 @@
       "rsi": 43.64,
       "beta": 1.78,
       "avgVolume": 3180963,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -424,7 +424,7 @@
       "rsi": 43.89,
       "beta": 1.39,
       "avgVolume": 5764916,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -446,7 +446,7 @@
       "rsi": 43.89,
       "beta": 1.41,
       "avgVolume": 3471401,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -468,7 +468,7 @@
       "rsi": 44.63,
       "beta": 1.29,
       "avgVolume": 21851555,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -490,7 +490,7 @@
       "rsi": 45.08,
       "beta": 1.42,
       "avgVolume": 12981644,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -512,7 +512,7 @@
       "rsi": 45.22,
       "beta": 1.55,
       "avgVolume": 28193480,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -534,7 +534,7 @@
       "rsi": 45.6,
       "beta": 1.2,
       "avgVolume": 2275431,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -556,7 +556,7 @@
       "rsi": 45.72,
       "beta": 2.52,
       "avgVolume": 5479266,
-      "daysToEarnings": 66,
+      "daysToEarnings": 65,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -578,7 +578,7 @@
       "rsi": 45.88,
       "beta": 1.31,
       "avgVolume": 8500625,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -600,7 +600,7 @@
       "rsi": 45.95,
       "beta": 1.51,
       "avgVolume": 10958337,
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -622,7 +622,7 @@
       "rsi": 46.06,
       "beta": 1.84,
       "avgVolume": 1893752,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -644,7 +644,7 @@
       "rsi": 46.36,
       "beta": 3.41,
       "avgVolume": 10191767,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -666,7 +666,7 @@
       "rsi": 46.43,
       "beta": 2.44,
       "avgVolume": 92377609,
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -688,7 +688,7 @@
       "rsi": 46.92,
       "beta": 1.29,
       "avgVolume": 683648,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -710,7 +710,7 @@
       "rsi": 47.08,
       "beta": 1.75,
       "avgVolume": 2357052,
-      "daysToEarnings": 60,
+      "daysToEarnings": 59,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -732,7 +732,7 @@
       "rsi": 47.09,
       "beta": 1.23,
       "avgVolume": 6240299,
-      "daysToEarnings": 20,
+      "daysToEarnings": 19,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -754,7 +754,7 @@
       "rsi": 47.11,
       "beta": 1.26,
       "avgVolume": 6926593,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -776,7 +776,7 @@
       "rsi": 47.15,
       "beta": 1.37,
       "avgVolume": 1638927,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -798,7 +798,7 @@
       "rsi": 47.18,
       "beta": 1.48,
       "avgVolume": 3389979,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -820,7 +820,7 @@
       "rsi": 47.37,
       "beta": 1.39,
       "avgVolume": 3257168,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -842,7 +842,7 @@
       "rsi": 47.39,
       "beta": 2.32,
       "avgVolume": 263336145,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -864,7 +864,7 @@
       "rsi": 47.46,
       "beta": 1.37,
       "avgVolume": 2178260,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -886,7 +886,7 @@
       "rsi": 47.65,
       "beta": 1.27,
       "avgVolume": 1453666,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -908,7 +908,7 @@
       "rsi": 47.93,
       "beta": 1.27,
       "avgVolume": 1159403,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -930,7 +930,7 @@
       "rsi": 48.03,
       "beta": 1.29,
       "avgVolume": 2074863,
-      "daysToEarnings": 25,
+      "daysToEarnings": 24,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -952,7 +952,7 @@
       "rsi": 48.23,
       "beta": 1.37,
       "avgVolume": 1883546,
-      "daysToEarnings": 21,
+      "daysToEarnings": 20,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -974,7 +974,7 @@
       "rsi": 48.69,
       "beta": 2.16,
       "avgVolume": 5211114,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -996,7 +996,7 @@
       "rsi": 48.73,
       "beta": 1.32,
       "avgVolume": 7828216,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1018,7 +1018,7 @@
       "rsi": 49.47,
       "beta": 1.23,
       "avgVolume": 927976,
-      "daysToEarnings": 25,
+      "daysToEarnings": 24,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1040,7 +1040,7 @@
       "rsi": 49.54,
       "beta": 2.4,
       "avgVolume": 25816634,
-      "daysToEarnings": 69,
+      "daysToEarnings": 68,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1062,7 +1062,7 @@
       "rsi": 49.79,
       "beta": 1.51,
       "avgVolume": 4464614,
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1084,7 +1084,7 @@
       "rsi": 49.93,
       "beta": 2.46,
       "avgVolume": 37820359,
-      "daysToEarnings": 89,
+      "daysToEarnings": 88,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1106,7 +1106,7 @@
       "rsi": 50.48,
       "beta": 1.3,
       "avgVolume": 4675780,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1128,7 +1128,7 @@
       "rsi": 50.64,
       "beta": 1.33,
       "avgVolume": 3745302,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1150,7 +1150,7 @@
       "rsi": 50.75,
       "beta": 1.22,
       "avgVolume": 1459841,
-      "daysToEarnings": 60,
+      "daysToEarnings": 59,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1172,7 +1172,7 @@
       "rsi": 51.22,
       "beta": 1.73,
       "avgVolume": 10578702,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1194,7 +1194,7 @@
       "rsi": 51.27,
       "beta": 1.25,
       "avgVolume": 3641108,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1216,7 +1216,7 @@
       "rsi": 51.28,
       "beta": 1.64,
       "avgVolume": 382651,
-      "daysToEarnings": 46,
+      "daysToEarnings": 45,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1238,7 +1238,7 @@
       "rsi": 51.31,
       "beta": 1.76,
       "avgVolume": 3736367,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1260,7 +1260,7 @@
       "rsi": 51.49,
       "beta": 1.66,
       "avgVolume": 422500,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1282,7 +1282,7 @@
       "rsi": 51.52,
       "beta": 1.61,
       "avgVolume": 5317192,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1304,7 +1304,7 @@
       "rsi": 51.75,
       "beta": 1.46,
       "avgVolume": 3806250,
-      "daysToEarnings": 45,
+      "daysToEarnings": 44,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1326,7 +1326,7 @@
       "rsi": 51.97,
       "beta": 2.57,
       "avgVolume": 24857307,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1348,7 +1348,7 @@
       "rsi": 52.03,
       "beta": 1.35,
       "avgVolume": 3665296,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1370,7 +1370,7 @@
       "rsi": 52.11,
       "beta": 1.94,
       "avgVolume": 14964407,
-      "daysToEarnings": 66,
+      "daysToEarnings": 65,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1392,7 +1392,7 @@
       "rsi": 52.16,
       "beta": 2.16,
       "avgVolume": 7432454,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1414,7 +1414,7 @@
       "rsi": 52.3,
       "beta": 2.14,
       "avgVolume": 8768882,
-      "daysToEarnings": 45,
+      "daysToEarnings": 44,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1436,7 +1436,7 @@
       "rsi": 52.44,
       "beta": 3.98,
       "avgVolume": 5530887,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1458,7 +1458,7 @@
       "rsi": 52.59,
       "beta": 1.27,
       "avgVolume": 15071984,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1480,7 +1480,7 @@
       "rsi": 52.64,
       "beta": 1.29,
       "avgVolume": 785092,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1502,7 +1502,7 @@
       "rsi": 52.74,
       "beta": 1.48,
       "avgVolume": 1123068,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1524,7 +1524,7 @@
       "rsi": 53.43,
       "beta": 1.59,
       "avgVolume": 5760983,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1546,7 +1546,7 @@
       "rsi": 53.58,
       "beta": 1.47,
       "avgVolume": 1685115,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1568,7 +1568,7 @@
       "rsi": 53.74,
       "beta": 1.65,
       "avgVolume": 3153789,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1590,7 +1590,7 @@
       "rsi": 53.76,
       "beta": 1.23,
       "avgVolume": 4657099,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1612,7 +1612,7 @@
       "rsi": 53.82,
       "beta": 1.39,
       "avgVolume": 7488750,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1634,7 +1634,7 @@
       "rsi": 53.86,
       "beta": 1.3,
       "avgVolume": 4424427,
-      "daysToEarnings": 40,
+      "daysToEarnings": 39,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1656,7 +1656,7 @@
       "rsi": 53.87,
       "beta": 1.68,
       "avgVolume": 787239,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1678,7 +1678,7 @@
       "rsi": 53.95,
       "beta": 1.69,
       "avgVolume": 5066883,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1700,7 +1700,7 @@
       "rsi": 54.06,
       "beta": 1.39,
       "avgVolume": 5443580,
-      "daysToEarnings": 18,
+      "daysToEarnings": 17,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1722,7 +1722,7 @@
       "rsi": 54.18,
       "beta": 1.28,
       "avgVolume": 9168679,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1744,7 +1744,7 @@
       "rsi": 54.2,
       "beta": 1.84,
       "avgVolume": 4814417,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1766,7 +1766,7 @@
       "rsi": 54.51,
       "beta": 1.36,
       "avgVolume": 733098,
-      "daysToEarnings": 20,
+      "daysToEarnings": 19,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1788,7 +1788,7 @@
       "rsi": 54.63,
       "beta": 1.42,
       "avgVolume": 6982411,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1810,7 +1810,7 @@
       "rsi": 54.67,
       "beta": 1.53,
       "avgVolume": 950921,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1832,7 +1832,7 @@
       "rsi": 54.71,
       "beta": 1.3,
       "avgVolume": 1322390,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1854,7 +1854,7 @@
       "rsi": 55.03,
       "beta": 1.2,
       "avgVolume": 3067921,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1876,7 +1876,7 @@
       "rsi": 55.07,
       "beta": 2.23,
       "avgVolume": 3802508,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1898,7 +1898,7 @@
       "rsi": 55.1,
       "beta": 2.57,
       "avgVolume": 18596624,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1920,7 +1920,7 @@
       "rsi": 55.13,
       "beta": 1.97,
       "avgVolume": 3821511,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -1942,7 +1942,7 @@
       "rsi": 55.27,
       "beta": 1.71,
       "avgVolume": 33777002,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1964,7 +1964,7 @@
       "rsi": 55.3,
       "beta": 1.51,
       "avgVolume": 7437848,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -1986,7 +1986,7 @@
       "rsi": 55.38,
       "beta": 1.39,
       "avgVolume": 475088,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2008,7 +2008,7 @@
       "rsi": 56.6,
       "beta": 1.27,
       "avgVolume": 1277285,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2030,7 +2030,7 @@
       "rsi": 57.3,
       "beta": 1.82,
       "avgVolume": 526829,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2052,7 +2052,7 @@
       "rsi": 57.3,
       "beta": 2.37,
       "avgVolume": 6470230,
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2074,7 +2074,7 @@
       "rsi": 57.52,
       "beta": 1.21,
       "avgVolume": 1598502,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2096,7 +2096,7 @@
       "rsi": 57.73,
       "beta": 2.43,
       "avgVolume": 19415478,
-      "daysToEarnings": 94,
+      "daysToEarnings": 93,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2118,7 +2118,7 @@
       "rsi": 57.83,
       "beta": 1.9,
       "avgVolume": 16058787,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2140,7 +2140,7 @@
       "rsi": 57.87,
       "beta": 2.27,
       "avgVolume": 30426246,
-      "daysToEarnings": 39,
+      "daysToEarnings": 38,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2162,7 +2162,7 @@
       "rsi": 58.15,
       "beta": 1.81,
       "avgVolume": 37198550,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2184,7 +2184,7 @@
       "rsi": 58.43,
       "beta": 1.52,
       "avgVolume": 18350804,
-      "daysToEarnings": 67,
+      "daysToEarnings": 66,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2206,7 +2206,7 @@
       "rsi": 58.84,
       "beta": 1.36,
       "avgVolume": 4592660,
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2228,7 +2228,7 @@
       "rsi": 58.93,
       "beta": 1.43,
       "avgVolume": 2206421,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2250,7 +2250,7 @@
       "rsi": 59.04,
       "beta": 1.29,
       "avgVolume": 1402392,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2272,7 +2272,7 @@
       "rsi": 59.21,
       "beta": 1.41,
       "avgVolume": 2633084,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2294,7 +2294,7 @@
       "rsi": 61.22,
       "beta": 1.36,
       "avgVolume": 2872129,
-      "daysToEarnings": 46,
+      "daysToEarnings": 45,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2316,7 +2316,7 @@
       "rsi": 61.28,
       "beta": 1.33,
       "avgVolume": 856752,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2338,7 +2338,7 @@
       "rsi": 61.7,
       "beta": 1.82,
       "avgVolume": 1503873,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2360,7 +2360,7 @@
       "rsi": 62.44,
       "beta": 1.78,
       "avgVolume": 876653,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2382,7 +2382,7 @@
       "rsi": 62.81,
       "beta": 1.26,
       "avgVolume": 3715814,
-      "daysToEarnings": 46,
+      "daysToEarnings": 45,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2404,7 +2404,7 @@
       "rsi": 62.98,
       "beta": 1.21,
       "avgVolume": 9558627,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2426,7 +2426,7 @@
       "rsi": 63.31,
       "beta": 3.61,
       "avgVolume": 7417791,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2448,7 +2448,7 @@
       "rsi": 63.44,
       "beta": 1.42,
       "avgVolume": 10925632,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2470,7 +2470,7 @@
       "rsi": 63.56,
       "beta": 1.37,
       "avgVolume": 4413762,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2492,7 +2492,7 @@
       "rsi": 63.67,
       "beta": 1.88,
       "avgVolume": 55558125,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2514,7 +2514,7 @@
       "rsi": 63.69,
       "beta": 1.46,
       "avgVolume": 40127037,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2536,7 +2536,7 @@
       "rsi": 63.95,
       "beta": 1.37,
       "avgVolume": 1571215,
-      "daysToEarnings": 82,
+      "daysToEarnings": 81,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2558,7 +2558,7 @@
       "rsi": 64.21,
       "beta": 1.59,
       "avgVolume": 40300149,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2580,7 +2580,7 @@
       "rsi": 64.72,
       "beta": 1.4,
       "avgVolume": 4562661,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2602,7 +2602,7 @@
       "rsi": 64.79,
       "beta": 1.22,
       "avgVolume": 1838860,
-      "daysToEarnings": 48,
+      "daysToEarnings": 47,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2624,7 +2624,7 @@
       "rsi": 65.05,
       "beta": 1.42,
       "avgVolume": 509939,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2646,7 +2646,7 @@
       "rsi": 65.1,
       "beta": 1.51,
       "avgVolume": 1441417,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2668,7 +2668,7 @@
       "rsi": 65.34,
       "beta": 1.55,
       "avgVolume": 2135128,
-      "daysToEarnings": 69,
+      "daysToEarnings": 68,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2690,7 +2690,7 @@
       "rsi": 65.74,
       "beta": 1.28,
       "avgVolume": 4058604,
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2712,7 +2712,7 @@
       "rsi": 65.98,
       "beta": 1.25,
       "avgVolume": 2299906,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2734,7 +2734,7 @@
       "rsi": 66.31,
       "beta": 1.5,
       "avgVolume": 33789213,
-      "daysToEarnings": 68,
+      "daysToEarnings": 67,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2756,7 +2756,7 @@
       "rsi": 68.64,
       "beta": 1.26,
       "avgVolume": 14093859,
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2778,7 +2778,7 @@
       "rsi": 68.74,
       "beta": 1.64,
       "avgVolume": 19081400,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2800,7 +2800,7 @@
       "rsi": 69.44,
       "beta": 1.6,
       "avgVolume": 7515652,
-      "daysToEarnings": 46,
+      "daysToEarnings": 45,
       "filterChecks": {
         "price": false,
         "beta": true,
@@ -2822,7 +2822,7 @@
       "rsi": 69.98,
       "beta": 1.35,
       "avgVolume": 12738818,
-      "daysToEarnings": 38,
+      "daysToEarnings": 37,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2844,7 +2844,7 @@
       "rsi": 70.42,
       "beta": 2.68,
       "avgVolume": 17468726,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": true,
         "beta": true,
@@ -2866,7 +2866,7 @@
       "rsi": 74.15,
       "beta": 2.21,
       "avgVolume": 5590977,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "filterChecks": {
         "price": false,
         "beta": true,
